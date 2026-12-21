@@ -574,3 +574,60 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+async function loadWeatherSurabaya() {
+  const nowIcon = document.getElementById("wNowIcon");
+  const nowTemp = document.getElementById("wNowTemp");
+  const nowDesc = document.getElementById("wNowDesc");
+  const hourlyBox = document.getElementById("wHourly");
+  if (!nowTemp || !hourlyBox) return;
+
+  const weatherMap = (code, isNight) => {
+    if (code === 0) return { icon: isNight ? "🌙" : "☀️", text: "Cerah" };
+    if (code <= 3) return { icon: isNight ? "☁️" : "⛅", text: "Berawan" };
+    if (code <= 48) return { icon: "🌫️", text: "Berkabut" };
+    if (code <= 67) return { icon: "🌧️", text: "Hujan" };
+    if (code <= 82) return { icon: "🌦️", text: "Hujan Lokal" };
+    return { icon: "⛈️", text: "Badai Petir" };
+  };
+
+  try {
+    const url =
+      "https://api.open-meteo.com/v1/forecast?latitude=-7.2575&longitude=112.7521&current=temperature_2m,weather_code,is_day&hourly=temperature_2m,weather_code&timezone=Asia%2FJakarta";
+    const res = await fetch(url);
+    const data = await res.json();
+
+    const cur = data.current;
+    const curInfo = weatherMap(cur.weather_code, cur.is_day === 0);
+    nowIcon.textContent = curInfo.icon;
+    nowTemp.textContent = `${Math.round(cur.temperature_2m)}°`;
+    nowDesc.textContent = `${curInfo.text} • Surabaya`;
+
+    const currentHour = new Date().getHours();
+    let startIdx = data.hourly.time.findIndex((t) => Number(t.slice(11, 13)) === currentHour);
+    if (startIdx < 0) startIdx = 0;
+
+    hourlyBox.innerHTML = "";
+    for (let i = 0; i < 5; i++) {
+      const idx = startIdx + i * 3; // jeda tiap 3 jam kayak di desain
+      if (idx >= data.hourly.time.length) break;
+      const hourNum = Number(data.hourly.time[idx].slice(11, 13));
+      const label = i === 0 ? "Now" : `${String(hourNum).padStart(2, "0")}:00`;
+      const temp = Math.round(data.hourly.temperature_2m[idx]);
+      const isNight = hourNum >= 18 || hourNum < 6;
+      const info = weatherMap(data.hourly.weather_code[idx], isNight);
+
+      hourlyBox.innerHTML += `
+        <div class="weather-slot">
+          <span>${label}</span>
+          <span class="weather-slot-icon">${info.icon}</span>
+          <span class="weather-slot-temp">${temp}°</span>
+        </div>
+      `;
+    }
+  } catch (err) {
+    nowDesc.textContent = "Cuaca gagal dimuat";
+  }
+}
+
+document.addEventListener("DOMContentLoaded", loadWeatherSurabaya);
