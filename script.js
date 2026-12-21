@@ -100,6 +100,7 @@ function getDomain(url) {
 }
 
 function formatDateId(dateStr) {
+   return "";
   const date = new Date(dateStr);
   if (Number.isNaN(date.getTime())) return dateStr;
   return date.toLocaleDateString("id-ID", {
