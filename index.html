@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WANALA UNAIR • Info &amp; Tautan Resmi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- NAVIGASI SAMPING (DESKTOP) -->
+    <aside class="sidebar" aria-label="Menu utama">
+      <div class="brand-badge" title="WANALA Universitas Airlangga">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 19l6.5-11 4.5 7 3-4.5L21 19H3z"></path>
+          <circle cx="17.5" cy="6.5" r="1.5"></circle>
+        </svg>
+      </div>
+
+      <nav class="side-nav">
+        <button class="nav-btn is-active" data-target="beranda" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"></path>
+          </svg>
+          <span>Beranda</span>
+        </button>
+
+        <button class="nav-btn" data-target="tautan" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11 4.93"></path>
+            <path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L13 19.07"></path>
+          </svg>
+          <span>Tautan</span>
+        </button>
+
+        <button class="nav-btn" data-target="berita" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5z"></path>
+            <path d="M19 9h2v8a2 2 0 0 1-2 2"></path>
+            <path d="M8 9h7M8 13h7M8 17h4"></path>
+          </svg>
+          <span>Berita</span>
+        </button>
+
+        <button class="nav-btn" data-target="profil" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M4 20a8 8 0 0 1 16 0"></path>
+          </svg>
+          <span>Profil</span>
+        </button>
+      </nav>
+
+      <button class="nav-btn nav-btn-cta" id="openModalSidebar" type="button" title="Kirim link berita">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14M5 12h14"></path>
+        </svg>
+        <span>Kirim</span>
+      </button>
+    </aside>
+
+    <!-- KONTEN UTAMA -->
+    <main class="main-content">
+      <!-- HEADER -->
+      <header class="topbar">
+        <div class="greeting">
+          <span class="pill-est">UKM • Sejak 13 April 1974 • Surabaya</span>
+          <h1>Halo, Kawan Alam! <span class="wave-dot" aria-hidden="true"></span></h1>
+          <p>Pusat informasi, profil organisasi, dan arsip publikasi berita <strong>@WANALAUNAIR</strong>.</p>
+        </div>
+
+        <button class="btn-outline" id="btnCopyBio" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <span>Salin Link</span>
+        </button>
+      </header>
+
+      <!-- BARIS 1: KARTU TIKET PASS + KARTU AKSI CEPAT -->
+      <section id="beranda" class="bento-top">
+        <!-- Kartu Pass -->
+        <article class="card ticket-card">
+          <div class="ticket-main">
+            <div class="ticket-eyebrow">
+            <span class="badge-orange">UNAIR</span>
+            </div>
+            <h2 class="ticket-title">WANALA UNAIR</h2>
+            <p class="ticket-subtitle">Mahasiswa Pencinta Alam Universitas Airlangga</p>
+
+            <div class="ticket-stats">
+              <div class="stat-item">
+                <span class="stat-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                    <path d="M16 2v4M8 2v4M3 10h18"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>1974</strong>
+                  <small>Berdiri</small>
+                </div>
+              </div>
+
+              <button
+                class="stat-item stat-clickable"
+                data-jump="profil"
+                data-open-tab="divisi"
+                type="button"
+                title="Lihat daftar 5 divisi WANALA"
+              >
+                <span class="stat-icon stat-orange">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 18l6-10 4 6 3-4 5 8H3z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>5 Divisi</strong>
+                  <small>Lihat daftar →</small>
+                </div>
+              </button>
+
+              <a
+                class="stat-item stat-clickable"
+                id="ticketMapsLink"
+                href="https://www.google.com/maps/search/?api=1&query=WANALA+Universitas+Airlangga+Surabaya"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Buka lokasi di Google Maps"
+              >
+                <span class="stat-icon stat-green">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 21s-6-5.5-6-10a6 6 0 1 1 12 0c0 4.5-6 10-6 10z"></path>
+                    <circle cx="12" cy="11" r="2.2"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Surabaya</strong>
+                  <small>Buka Maps ↗</small>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="ticket-divider" aria-hidden="true"></div>
+
+          <div class="ticket-stub">
+            <div class="logo-box" aria-label="Logo WANALA">
+              <img
+                id="logoImg"
+                src="assets/logo-wanala.png"
+                alt="Logo WANALA Universitas Airlangga"
+              />
+              <div class="logo-fallback" id="logoFallback" aria-hidden="true">
+                <span class="crest-top">WANALA</span>
+                <div class="crest-split">
+                  <span class="crest-blue"></span>
+                  <span class="crest-yellow"></span>
+                  <svg class="crest-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="17" r="4"></circle>
+                    <path d="M4 10c3 0 5-2 8-5 3 3 5 5 8 5-2 2-5 3-8 3s-6-1-8-3z"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <span class="stub-code">@WANALAUNAIR</span>
+            <div class="fake-barcode" aria-hidden="true"></div>
+          </div>
+        </article>
+
+        <!-- Kartu Gelap Aksi Cepat -->
+        <article class="card action-card">
+          <div class="action-head">
+            <div>
+              <span class="action-kicker">Hubungi &amp; Kontribusi</span>
+              <h2>Akses Cepat</h2>
+            </div>
+            <div class="sun-orb" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8"></polygon>
+              </svg>
+            </div>
+          </div>
+
+          <div class="action-buttons">
+            <a class="btn-orange" id="btnWaCp" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span>Contact Person (WA)</span>
+            </a>
+
+            <button class="btn-glass" id="openModalHero" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M5 12h14"></path>
+              </svg>
+              <span>Kirim Berita Anggota</span>
+            </button>
+          </div>
+
+          <div class="division-summary">
+            <div class="division-head">
+              <strong>5 Divisi WANALA</strong>
+              <span class="news-pill"><strong id="newsCountBadge">0</strong> Berita</span>
+            </div>
+            <div class="division-chips">
+              <button class="division-chip" data-jump="profil" data-open-tab="divisi" type="button">1. Hutan Gunung</button>
+              <button class="division-chip" data-jump="profil" data-open-tab="divisi" type="button">2. Sungai, Danau, dan Samudra</button>
+              <button class="division-chip" data-jump="profil" data-open-tab="divisi" type="button">3. Susur Gua</button>
+              <button class="division-chip" data-jump="profil" data-open-tab="divisi" type="button">4. Panjat Tebing</button>
+              <button class="division-chip" data-jump="profil" data-open-tab="divisi" type="button">5. Penelitian Lingkungan Hidup dan Alam Bebas</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- BARIS 2: HERO VISUAL + TAUTAN PENTING -->
+      <section class="bento-middle">
+        <!-- Hero Card dengan Fallback Ilustrasi Alam -->
+        <article class="card hero-card">
+          <img
+            id="heroPhoto"
+            class="hero-photo"
+            src="assets/hero-wanala.jpg"
+            alt="Kegiatan Alam Bebas WANALA Universitas Airlangga"
+          />
+
+          <svg class="hero-art" viewBox="0 0 800 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFE0C2" />
+                <stop offset="52%" stop-color="#F7C79F" />
+                <stop offset="100%" stop-color="#CFE3DF" />
+              </linearGradient>
+              <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FF9B54" />
+                <stop offset="100%" stop-color="#F55524" />
+              </linearGradient>
+              <linearGradient id="mtn1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#286E75" />
+                <stop offset="100%" stop-color="#174950" />
+              </linearGradient>
+              <linearGradient id="mtn2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#194B50" />
+                <stop offset="100%" stop-color="#0E2E33" />
+              </linearGradient>
+            </defs>
+            <rect width="800" height="460" fill="url(#skyGrad)" />
+            <circle cx="585" cy="135" r="76" fill="url(#sunGrad)" opacity="0.9" />
+            <circle cx="585" cy="135" r="108" fill="#F55524" opacity="0.16" />
+            <path d="M0 300 L170 150 L290 250 L460 115 L630 270 L800 185 L800 460 L0 460 Z" fill="#5D9292" opacity="0.45" />
+            <path d="M0 330 L130 220 L275 305 L435 170 L590 315 L800 225 L800 460 L0 460 Z" fill="url(#mtn1)" />
+            <path d="M0 385 Q180 315 360 365 T800 320 L800 460 L0 460 Z" fill="url(#mtn2)" />
+            <path d="M0 415 Q260 380 480 418 T800 398 L800 460 L0 460 Z" fill="#F55524" opacity="0.28" />
+          </svg>
+
+          <div class="hero-overlay"></div>
+
+          <div class="hero-top-pill">
+            <span>Cinta Alam &amp; Kekeluargaan</span>
+          </div>
+
+          <div class="hero-bottom-grid">
+            <div class="hero-sign">
+              <span class="sign-label">WANALA • EST. 1974</span>
+              <h3>pencinta alam Universitas Airlangga.</h3>
+            </div>
+
+            <div class="mini-info-card">
+              <span class="mini-kicker">Landasan &amp; Asas</span>
+              <p>Tri Dharma PT, Kode Etik Pencinta Alam, Pancasila, &amp; UUD 1945.</p>
+              <button class="text-link-btn" data-jump="profil" data-open-tab="ringkasan" type="button">
+                Baca selengkapnya →
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kartu Tautan Resmi -->
+        <article id="tautan" class="card links-card">
+          <div class="links-head">
+            <div>
+              <span class="section-kicker">Kanal Resmi</span>
+              <h2>Tautan WANALA</h2>
+            </div>
+            <a
+              class="map-pin"
+              id="linksMapsIcon"
+              href="https://www.google.com/maps/search/?api=1&query=WANALA+Universitas+Airlangga+Surabaya"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Buka lokasi di Google Maps"
+              aria-label="Buka lokasi WANALA di Google Maps"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-6-5.5-6-10a6 6 0 1 1 12 0c0 4.5-6 10-6 10z"></path>
+                <circle cx="12" cy="11" r="2"></circle>
+              </svg>
+            </a>
+          </div>
+
+          <div class="links-canvas">
+            <div id="socialLinksList" class="social-list"></div>
+          </div>
+        </article>
+      </section>
+
+      <!-- BARIS 3: KUMPULAN BERITA -->
+      <section id="berita" class="card news-card">
+        <div class="news-header">
+          <div>
+            <span class="section-kicker">Arsip Publikasi</span>
+            <h2>Kumpulan Berita Organisasi</h2>
+            <p class="muted-text">Klik judul untuk membaca langsung di platform media asli.</p>
+          </div>
+          <button class="btn-orange-sm" id="openModalNews" type="button">
+            + Tambah Berita
+          </button>
+        </div>
+
+        <div class="demo-banner" id="demoBanner">
+          <strong>Mode Uji Coba Lokal:</strong> Saat ini berita disimpan sementara di browser laptopmu agar bisa langsung dites sebelum disambungkan ke Google Sheets. Untuk mencoba form kirim berita, gunakan kode tes <code>WNL-TEST</code>.
+        </div>
+
+        <div class="news-toolbar">
+          <label class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <input
+              type="search"
+              id="newsSearch"
+              placeholder="Cari judul berita atau nama media..."
+              autocomplete="off"
+            />
+          </label>
+        </div>
+
+        <div id="newsList" class="news-list"></div>
+        <p id="newsEmpty" class="empty-state" hidden>
+          Belum ada berita yang cocok dengan pencarianmu.
+        </p>
+      </section>
+
+      <!-- BARIS 4: PROFIL, DIVISI, FILOSOFI, KODE ETIK & JANJI -->
+      <section id="profil" class="card profile-card">
+        <div class="profile-header">
+          <div>
+            <span class="section-kicker">Tentang Organisasi</span>
+            <h2>Profil, Divisi &amp; Filosofi</h2>
+          </div>
+          <div class="tab-group" role="tablist" aria-label="Bagian profil WANALA">
+            <button class="tab-btn is-active" role="tab" aria-selected="true" data-tab="ringkasan" type="button">Ringkasan</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="divisi" type="button">5 Divisi</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="filosofi" type="button">Filosofi</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="kode-etik" type="button">Kode Etik</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="janji" type="button">Janji</button>
+          </div>
+        </div>
+
+        <!-- TAB 1: RINGKASAN -->
+        <div class="tab-panel is-active" data-panel="ringkasan">
+          <div class="info-grid">
+            <div class="info-box">
+              <h3>Identitas &amp; Kedudukan</h3>
+              <p>
+                <strong>WANALA UNIVERSITAS AIRLANGGA</strong> didirikan di Surabaya pada tanggal
+                <strong>13 April 1974</strong> untuk waktu yang tidak terbatas, dan berkedudukan
+                sebagai Unit Kegiatan Mahasiswa (UKM) di lingkungan Universitas Airlangga.
+              </p>
+            </div>
+
+            <div class="info-box">
+              <h3>Landasan &amp; Asas</h3>
+              <p>
+                Berlandaskan <strong>Tri Dharma Perguruan Tinggi</strong>, <strong>Kode Etik Pencinta Alam</strong>,
+                <strong>Pancasila</strong>, dan <strong>Undang-Undang Dasar 1945</strong>.
+                Berasaskan <strong>cinta alam dan kekeluargaan</strong>.
+              </p>
+            </div>
+
+            <div class="info-box">
+              <h3>Maksud &amp; Tujuan</h3>
+              <p>
+                Wadah apresiasi olahraga di alam bebas, ilmu pengetahuan, dan mematangkan kepribadian
+                anggota yang bertakwa, patriot, intelektual, setia kawan, dan berperikemanusiaan
+                untuk menyalurkan bakat serta minat mahasiswa di bidang cinta alam.
+              </p>
+            </div>
+
+            <div class="info-box info-box-accent">
+              <h3>Ruang Lingkup Aktivitas</h3>
+              <ul class="compact-list">
+                <li>Kegiatan di alam bebas yang bersifat ilmiah maupun keterampilan.</li>
+                <li>Usaha pelestarian alam dan lingkungan hidup.</li>
+                <li>Pendidikan dan latihan untuk meningkatkan pengetahuan anggota.</li>
+                <li>Pengabdian kepada masyarakat.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="keanggotaan-bar">
+            <span class="pill-chip">Anggota Biasa</span>
+            <span class="pill-chip">Anggota Luar Biasa</span>
+            <span class="pill-chip">Anggota Kehormatan</span>
+            <small>Dapat diperbarui dengan teks Visi &amp; Misi kepengurusan resmi.</small>
+          </div>
+        </div>
+
+        <!-- TAB 2: 5 DIVISI -->
+        <div class="tab-panel" data-panel="divisi">
+          <ol class="division-grid">
+            <li><span>01</span><div><h3>Hutan Gunung</h3><p>Pengembaraan dan keterampilan navigasi di kawasan hutan serta pegunungan.</p></div></li>
+            <li><span>02</span><div><h3>Sungai, Danau, dan Samudra</h3><p>Kegiatan kepencintaalaman dan olahraga di wilayah perairan.</p></div></li>
+            <li><span>03</span><div><h3>Susur Gua</h3><p>Penelusuran gua dan penerapan teknik keselamatan di medan karst bawah tanah.</p></div></li>
+            <li><span>04</span><div><h3>Panjat Tebing</h3><p>Latihan, pemanjatan, serta teknik tali-temali di tebing alam maupun buatan.</p></div></li>
+            <li><span>05</span><div><h3>Penelitian Lingkungan Hidup dan Alam Bebas</h3><p>Kajian ilmiah, dokumentasi, dan upaya pelestarian lingkungan hidup.</p></div></li>
+          </ol>
+        </div>
+
+        <!-- TAB 3: FILOSOFI & IDENTITAS -->
+        <div class="tab-panel" data-panel="filosofi">
+          <div class="info-grid">
+            <div class="info-box">
+              <div class="swatch-row">
+                <span class="swatch swatch-orange" title="Merah Bata RGB(245,85,36)"></span>
+                <span class="swatch swatch-green" title="Hijau Keseimbangan"></span>
+                <span class="swatch swatch-white" title="Putih"></span>
+              </div>
+              <h3>Jaket Merah Bata</h3>
+              <p>
+                Jaket berlengan panjang dan bertudung berwarna merah bata (<code>RGB 245, 85, 36</code>).
+                Lengan kanan bergaris <strong>hijau–putih–hijau</strong> bermakna keseimbangan alam,
+                lengan kiri terpasang badge WANALA, serta tulisan melengkung hitam di punggung.
+              </p>
+            </div>
+
+            <div class="info-box">
+              <div class="swatch-row">
+                <span class="swatch swatch-yellow" title="Kuning - Agung"></span>
+                <span class="swatch swatch-blue" title="Biru - Ksatria"></span>
+                <span class="swatch swatch-yellow" title="Kuning - Agung"></span>
+              </div>
+              <h3>Bendera Kuning–Biru–Kuning</h3>
+              <p>
+                Rasio panjang banding lebar <strong>3:2</strong> dengan proporsi masing-masing sepertiga.
+                <strong>Biru</strong> berarti ksatria, <strong>kuning</strong> berarti agung, serta lambang
+                dan tulisan berwarna <strong>hitam</strong> yang bermakna kemantapan.
+              </p>
+            </div>
+
+            <div class="info-box">
+              <div class="swatch-row">
+                <span class="swatch swatch-red" title="Merah - Berani"></span>
+                <span class="swatch swatch-black" title="Hitam - Kemantapan"></span>
+                <span class="swatch swatch-blue"></span>
+                <span class="swatch swatch-yellow"></span>
+              </div>
+              <h3>Badge Segi Lima</h3>
+              <p>
+                Berbentuk segi lima dengan dasar biru (kiri) dan kuning (kanan). Bagian atas bertuliskan
+                <strong>WANALA</strong> berwarna merah yang berarti berani di atas dasar hitam.
+              </p>
+            </div>
+
+            <div class="info-box">
+              <h3>Lambang Garuda Muka</h3>
+              <p>
+                Lambang WANALA Universitas Airlangga adalah <strong>Garuda Muka mencengkeram bola dunia</strong>,
+                mengandung arti bahwa kegiatan WANALA meliputi kegiatan di alam semesta.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: KODE ETIK -->
+        <div class="tab-panel" data-panel="kode-etik">
+          <p class="doc-intro">
+            Disahkan bersama dalam <strong>Gladian IV, Ujung Pandang, 1974</strong>.
+          </p>
+          <div class="info-grid">
+            <div class="info-box">
+              <h3>Kesadaran Dasar</h3>
+              <ol class="numbered-list">
+                <li>Pencinta alam Indonesia sadar bahwa alam semesta beserta isinya adalah ciptaan Tuhan Yang Maha Esa.</li>
+                <li>Pencinta alam Indonesia sebagai bagian masyarakat Indonesia sadar akan tanggung jawab kepada Tuhan, bangsa, dan tanah air.</li>
+                <li>Pencinta alam Indonesia sadar bahwa pencinta alam adalah makhluk hidup yang mencintai alam sebagai anugerah Tuhan Yang Maha Esa.</li>
+              </ol>
+            </div>
+
+            <div class="info-box info-box-accent">
+              <h3>Pernyataan Sikap</h3>
+              <ol class="numbered-list">
+                <li>Mengabdi kepada Tuhan Yang Maha Esa.</li>
+                <li>Memelihara alam beserta isinya serta menggunakan sumber alam sesuai kebutuhannya.</li>
+                <li>Mengabdi kepada bangsa dan tanah air.</li>
+                <li>Menghormati tata kehidupan masyarakat sekitar serta menghargai manusia dan kerabatnya.</li>
+                <li>Mempererat tali persaudaraan antara pencinta alam sesuai asas pencinta alam.</li>
+                <li>Saling membantu dan menghargai dalam pengabdian kepada Tuhan, bangsa, dan tanah air.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: JANJI WANALA -->
+        <div class="tab-panel" data-panel="janji">
+          <ol class="promise-grid">
+            <li><span>01</span>Bertakwa kepada Tuhan Yang Maha Esa.</li>
+            <li><span>02</span>Menjunjung tinggi kehormatan nusa, bangsa, negara serta almamater.</li>
+            <li><span>03</span>Tidak akan berbuat sesuatu yang merugikan nusa, bangsa, negara serta almamater.</li>
+            <li><span>04</span>Menjaga kesatuan dan persatuan di antara anggota serta memajukan organisasi.</li>
+            <li><span>05</span>Setia kawan dan suka tolong-menolong.</li>
+            <li><span>06</span>Selalu menjaga keseimbangan, keselarasan, dan kelestarian alam serta tidak merusak lingkungan.</li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>© 2026 WANALA Universitas Airlangga • Surabaya</p>
+      </footer>
+    </main>
+
+    <!-- NAVIGASI BAWAH MELAYANG (MOBILE) -->
+    <nav class="bottom-nav" aria-label="Menu navigasi bawah">
+      <button class="bnav-btn is-active" data-target="beranda" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"></path>
+        </svg>
+        <span>Beranda</span>
+      </button>
+
+      <button class="bnav-btn" data-target="tautan" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11 4.93"></path>
+          <path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L13 19.07"></path>
+        </svg>
+        <span>Tautan</span>
+      </button>
+
+      <button class="bnav-fab" id="openModalMobile" type="button" aria-label="Kirim link berita">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14M5 12h14"></path>
+        </svg>
+      </button>
+
+      <button class="bnav-btn" data-target="berita" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5z"></path>
+          <path d="M8 9h7M8 13h7"></path>
+        </svg>
+        <span>Berita</span>
+      </button>
+
+      <button class="bnav-btn" data-target="profil" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 20a8 8 0 0 1 16 0"></path>
+        </svg>
+        <span>Profil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- MODAL KIRIM BERITA ANGGOTA -->
+  <div class="modal-backdrop" id="newsModal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker">Khusus Anggota</span>
+          <h2 id="modalTitle">Tambahkan Link Berita</h2>
+        </div>
+        <button class="modal-close" id="closeModal" type="button" aria-label="Tutup form">×</button>
+      </div>
+
+      <p class="modal-desc">
+        Berita langsung tayang setelah Nomor Anggota terverifikasi. Tanggal kirim dan nama media tercatat otomatis.
+      </p>
+
+      <form id="newsForm" novalidate>
+        <div class="form-field">
+          <label for="memberId">Nomor Anggota</label>
+          <input
+            id="memberId"
+            name="memberId"
+            type="text"
+            placeholder="Masukkan Nomor Anggota kamu"
+            autocomplete="off"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="newsTitle">Judul Berita</label>
+          <input
+            id="newsTitle"
+            name="newsTitle"
+            type="text"
+            placeholder="Contoh: Ekspedisi WANALA UNAIR di Pegunungan Jawa Timur"
+            maxlength="140"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="newsUrl">Link Publikasi Berita</label>
+          <input
+            id="newsUrl"
+            name="newsUrl"
+            type="url"
+            placeholder="https://news.unair.ac.id/..."
+            required
+          />
+        </div>
+
+        <div class="form-message" id="formMessage" hidden></div>
+
+        <button class="btn-orange btn-full" id="submitNewsBtn" type="submit">
+          <span>Publikasikan Berita</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
